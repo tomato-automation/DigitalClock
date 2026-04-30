@@ -14,7 +14,7 @@ A beautiful, feature-rich digital clock application with real-time updates, mult
 
 ## 🚀 Live Demo
 
-[View Live Clock](https://tomato-automation.github.io/digital-clock)
+[View Live Clock](https://tomato-automation.github.io/DigitalClock)
 
 ## 🛠️ Tech Stack
 
