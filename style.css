@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Monaco', 'Courier New', monospace;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s ease;
+    padding: 20px;
+}
+
+/* Dark mode styles */
+body.dark-mode {
+    background: linear-gradient(135deg, #1e1e2e 0%, #2d2d44 100%);
+}
+
+body.dark-mode .clock-card {
+    background: rgba(30, 30, 46, 0.95);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .time-display {
+    color: #00ff9d;
+    text-shadow: 0 0 20px rgba(0, 255, 157, 0.3);
+}
+
+body.dark-mode .date-display {
+    color: #a0a0c0;
+}
+
+body.dark-mode .info-card {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .btn {
+    background: #2d2d44;
+    color: #e0e0e0;
+}
+
+body.dark-mode .btn:hover {
+    background: #3d3d5c;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+}
+
+.clock-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 50px;
+    padding: 50px 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.clock-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.4);
+}
+
+.time-display {
+    font-size: 5rem;
+    font-weight: bold;
+    color: #333;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#hours, #minutes, #seconds {
+    min-width: 120px;
+    display: inline-block;
+    text-align: center;
+}
+
+.colon {
+    animation: blink 1s infinite;
+    font-size: 5rem;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+.ampm {
+    font-size: 2rem;
+    margin-left: 15px;
+    color: #667eea;
+    font-weight: normal;
+}
+
+.date-display {
+    font-size: 1.5rem;
+    color: #666;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 40px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    font-family: inherit;
+}
+
+.btn:hover {
+    background: #764ba2;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.theme-btn {
+    background: #ff6b6b;
+}
+
+.theme-btn:hover {
+    background: #ff5252;
+}
+
+.extra-info {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.info-card {
+    background: rgba(102, 126, 234, 0.1);
+    padding: 12px 20px;
+    border-radius: 20px;
+    min-width: 120px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.info-label {
+    display: block;
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-value {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #667eea;
+}
+
+body.dark-mode .info-value {
+    color: #00ff9d;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .time-display {
+        font-size: 2.5rem;
+        gap: 5px;
+    }
+    
+    #hours, #minutes, #seconds {
+        min-width: 60px;
+    }
+    
+    .colon {
+        font-size: 2.5rem;
+    }
+    
+    .ampm {
+        font-size: 1.2rem;
+    }
+    
+    .date-display {
+        font-size: 1rem;
+    }
+    
+    .clock-card {
+        padding: 30px 20px;
+    }
+    
+    .info-card {
+        min-width: 90px;
+        padding: 8px 15px;
+    }
+    
+    .info-value {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .time-display {
+        font-size: 1.8rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    #hours, #minutes, #seconds {
+        min-width: 45px;
+    }
+    
+    .colon {
+        font-size: 1.8rem;
+    }
+    
+    .controls {
+        gap: 10px;
+    }
+    
+    .btn {
+        padding: 8px 15px;
+        font-size: 0.85rem;
+    }
+}
