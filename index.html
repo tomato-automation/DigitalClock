@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful digital clock with date display, 12/24 hour format toggle, and dark/light mode.">
+    <meta name="author" content="[Your Name]">
+    <title>🕐 Digital Clock | Modern Time Display</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕐</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <div class="clock-card">
+            <div class="time-display">
+                <span id="hours">00</span>
+                <span class="colon">:</span>
+                <span id="minutes">00</span>
+                <span class="colon">:</span>
+                <span id="seconds">00</span>
+                <span id="ampm" class="ampm"></span>
+            </div>
+            
+            <div class="date-display">
+                <span id="dayName">Monday</span>,
+                <span id="monthName">January</span>
+                <span id="dayNumber">1</span>,
+                <span id="year">2024</span>
+            </div>
+            
+            <div class="controls">
+                <button id="formatToggle" class="btn">Switch to 12-Hour</button>
+                <button id="themeToggle" class="btn theme-btn">🌙 Dark Mode</button>
+            </div>
+            
+            <div class="extra-info">
+                <div class="info-card">
+                    <span class="info-label">Week of Year</span>
+                    <span id="weekNumber" class="info-value">0</span>
+                </div>
+                <div class="info-card">
+                    <span class="info-label">Day of Year</span>
+                    <span id="dayOfYear" class="info-value">0</span>
+                </div>
+                <div class="info-card">
+                    <span class="info-label">Timezone</span>
+                    <span id="timezone" class="info-value">Loading...</span>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>✨ Live digital clock | Updates every second</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
